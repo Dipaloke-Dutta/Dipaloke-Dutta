@@ -3,7 +3,9 @@
 <p align="center">Computer Science Undergraduate | Machine Learning Enthusiast | Competitive Programmer</p>
 
 <div align="center">
-  <img src="https://raw.githubusercontent.com/Dipaloke-Dutta/Dipaloke-Dutta/koi-output/git-koi.svg" alt="Git Koi Pond" />
+  <a href="https://github.com/reginaldalfret/git-koi-aquarium">
+    <img src="koi/aquarium.svg" width="100%" alt="My Live GitHub Koi Aquarium" />
+  </a>
 </div>
 
 ---
