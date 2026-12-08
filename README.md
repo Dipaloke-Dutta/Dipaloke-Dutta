@@ -1,21 +1,64 @@
-# 💫 About Me:
-👋 Hi! I'm a Computer Science student passionate about coding in Python and C. I love solving problems, exploring data structures, and building efficient software. 🌱 Learning daily through hands-on projects and inspired by technology, logic, and data-driven insights. 🚀 Always curious, always improving.<br>
+<h1 align="center">Hey 👋 What's Up? I'm Dipaloke</h1>
 
-
-## 🌐 Socials:
-[![Instagram](https://img.shields.io/badge/Instagram-%23E4405F.svg?logo=Instagram&logoColor=white)](https://instagram.com/dipalokedutta) [![LinkedIn](https://img.shields.io/badge/LinkedIn-%230077B5.svg?logo=linkedin&logoColor=white)](https://linkedin.com/in/Dipaloke Dutta) [![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:dipalokedutta.15@gmail.com) 
-
-# 💻 Tech Stack:
-![C++](https://img.shields.io/badge/c++-%2300599C.svg?style=for-the-badge&logo=c%2B%2B&logoColor=white) ![C](https://img.shields.io/badge/c-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white) ![HTML5](https://img.shields.io/badge/html5-%23E34F26.svg?style=for-the-badge&logo=html5&logoColor=white) ![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
-# 📊 GitHub Stats:
-![](https://github-readme-stats.vercel.app/api?username=Dipaloke-Dutta&theme=radical&hide_border=false&include_all_commits=true&count_private=false)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=Dipaloke-Dutta&theme=radical&hide_border=false)<br/>
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=Dipaloke-Dutta&theme=radical&hide_border=false&include_all_commits=true&count_private=false&layout=compact)
-
-### 🔝 Top Contributed Repo
-![](https://github-contributor-stats.vercel.app/api?username=Dipaloke-Dutta&limit=5&theme=dark&combine_all_yearly_contributions=true)
+<p align="center">Computer Science Undergraduate | Machine Learning Enthusiast | Competitive Programmer</p>
 
 ---
-[![](https://visitcount.itsvg.in/api?id=Dipaloke-Dutta&icon=0&color=0)](https://visitcount.itsvg.in)
 
-<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
+### 👨‍💻 About Me
+
+- 🎓 Pursuing my undergraduate degree in Computer Science & Engineering at **B.P. Poddar Institute of Management and Technology**
+- 🌱 Currently building end-to-end ML models and maintaining a daily coding streak in [`ml-daily-lab`](https://github.com/Dipaloke-Dutta/ml-daily-lab)
+- 💡 Practicing Data Structures & Algorithms on **LeetCode**
+- 📜 Certified in **Database Management Systems (NPTEL)** and **Introduction to Machine Learning (IBM)**
+- 🎹 Outside of code, I enjoy playing the piano
+
+---
+
+<h3 align="center">Tech Stack</h3>
+
+<div align="center">
+  <img src="https://skillicons.dev/icons?i=py,c,cpp,git,github,vscode,linux" alt="Tech Stack" />
+</div>
+
+---
+
+<h3 align="center">Connect with Me</h3>
+
+<div align="center">
+  <a href="https://www.linkedin.com/in/dipaloke-dutta-028756330/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LinkedIn&logo=linkedin&label=&color=0077B5&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LinkedIn" />
+  </a>
+  <a href="https://leetcode.com/u/Dipaloke02/" target="_blank">
+    <img src="https://img.shields.io/static/v1?message=LeetCode&logo=leetcode&label=&color=FFA116&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="LeetCode" />
+  </a>
+  <a href="mailto:dipalokedutta.15@gmail.com">
+    <img src="https://img.shields.io/static/v1?message=Gmail&logo=gmail&label=&color=EA4335&logoColor=white&labelColor=&style=for-the-badge" height="25" alt="Email" />
+  </a>
+</div>
+
+---
+
+<h3 align="center">GitHub Stats</h3>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=Dipaloke-Dutta&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="150" alt="Streak Graph" />
+  <img src="https://github-profile-trophy.vercel.app/?username=Dipaloke-Dutta&theme=dracula&column=-1&row=1&margin-w=8&margin-h=8" height="150" alt="Trophy Graph" />
+</div>
+
+---
+
+<h3 align="center">Contribution Graph</h3>
+
+<div align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Dipaloke-Dutta/Dipaloke-Dutta/output/pacman-contribution-graph-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Dipaloke-Dutta/Dipaloke-Dutta/output/pacman-contribution-graph.svg">
+    <img alt="Pacman Contribution Graph" src="https://raw.githubusercontent.com/Dipaloke-Dutta/Dipaloke-Dutta/output/pacman-contribution-graph.svg">
+  </picture>
+</div>
+
+---
+
+<div align="center">
+  <img src="https://visitor-badge.laobi.icu/badge?page_id=Dipaloke-Dutta.Dipaloke-Dutta" alt="Profile Views" />
+</div>
