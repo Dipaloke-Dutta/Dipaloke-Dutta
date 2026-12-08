@@ -2,6 +2,10 @@
 
 <p align="center">Computer Science Undergraduate | Machine Learning Enthusiast | Competitive Programmer</p>
 
+<div align="center">
+  <img src="https://raw.githubusercontent.com/Dipaloke-Dutta/Dipaloke-Dutta/koi-output/git-koi.svg" alt="Git Koi Pond" />
+</div>
+
 ---
 
 ### 👨‍💻 About Me
@@ -44,6 +48,7 @@
   <img src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=Dipaloke-Dutta&theme=dracula" height="165" alt="Profile Details" />
   <img src="https://streak-stats.demolab.com?user=Dipaloke-Dutta&locale=en&mode=daily&theme=dracula&hide_border=false&border_radius=5&order=3" height="165" alt="Streak Graph" />
 </div>
+
 ---
 
 <h3 align="center">Contribution Graph</h3>
