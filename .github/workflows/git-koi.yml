@@ -2,7 +2,6 @@ name: Generate Git Koi
 
 on:
   schedule:
-    # Runs automatically every day at 00:00 UTC
     - cron: "0 0 * * *"
   workflow_dispatch:
   push:
@@ -17,18 +16,16 @@ jobs:
     timeout-minutes: 5
 
     steps:
-      - name: Checkout repository
-        uses: actions/checkout@v4
-
       - name: Generate Git Koi SVG
-        uses: abozanona/git-koi@main
+        uses: cheesits456/github-koi@main
         with:
           github_user_name: ${{ github.repository_owner }}
+          outputs: dist/git-koi.svg
 
-      - name: Push Git Koi SVG to output branch
+      - name: Push Git Koi SVG to koi-output branch
         uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
-          target_branch: output
+          target_branch: koi-output
           build_dir: dist
           keep_history: false
         env:
