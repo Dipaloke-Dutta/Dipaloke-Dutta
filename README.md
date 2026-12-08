@@ -3,8 +3,8 @@
 <p align="center">Computer Science Undergraduate | Machine Learning Enthusiast | Competitive Programmer</p>
 
 <div align="center">
-  <a href="https://github.com/reginaldalfret/git-koi-aquarium">
-    <img src="koi/aquarium.svg" width="100%" alt="My Live GitHub Koi Aquarium" />
+  <a href="https://dipaloke-dutta.github.io/dino-valley/">
+    <img src="https://raw.githubusercontent.com/Dipaloke-Dutta/dino-valley/main/assets/valley.svg" width="100%" alt="My Live GitHub Dino Valley" />
   </a>
 </div>
 
